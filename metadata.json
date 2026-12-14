@@ -1,0 +1,8 @@
+{
+  "name": "TreeLab — Decision Tree Overfitting & Responsible-AI Workbench",
+  "description": "Interactive machine learning lab to analyze decision tree overfitting on course-completion data, inspect North vs South group fairness, and author a Responsible-AI note with Colab notebook export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
